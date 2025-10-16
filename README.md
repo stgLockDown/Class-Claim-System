@@ -301,11 +301,3 @@ curl http://localhost:3001/api/health
 ## 📄 License
 
 This is a proprietary MVP developed for demonstration purposes.
-
-## 👨‍💻 Development Team
-
-Developed by NinjaTech AI for COO demonstration and stakeholder review.
-
----
-
-**For questions or support, please contact the development team.**
