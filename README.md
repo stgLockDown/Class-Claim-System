@@ -6,7 +6,7 @@ ClassReschedule is a streamlined application designed to reduce no-call, no-show
 
 ## 🚀 Live Demo
 
-**Access the application here:** https://5173-4eebd498-dc6c-482a-b4c7-dc344c9e7813.proxy.daytona.works
+**Access the application here:** : Temp
 
 ## ✨ Key Features
 
